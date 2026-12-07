@@ -47,6 +47,20 @@ See the [Shield Guide](docs/shield-guide.md) on how to set up the devicetree ove
 - No stored calibration yet: `actuation-percent`, `swing`, fallback thresholds, and `load-comp-scale` are set in devicetree at compile time.
 - No deep sleep on nRF52840: Leave `CONFIG_ZMK_SLEEP` disabled. It's not possible to wake up the chip with an EC matrix. Since tripwire already enables sufficiently low power consumption, just embrace and enjoy the always-on BLE experience!
 
+## How the sausage is made
+
+Code fully written by LLMs and not human reviewed.
+
+<details>
+<summary>Full cast</summary>
+
+- Driver & backends: Claude Fable 5.1, Claude Opus 5, Claude Sonnet 5, Claude Fable 5
+- Shell & calibration: Claude Opus 5.5, Claude Fable 5.2
+- Documentation: Claude Opus 5.5 (first draft), Gemini 4 Neon and me (de-Claudification)
+- Hardware testing, measurements, occasional decisions, ideas guy: me
+
+</details>
+
 ## License
 
 MIT
