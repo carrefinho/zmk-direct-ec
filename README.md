@@ -1,3 +1,5 @@
+![Caroline PCB: every sense and drive trace runs straight from the EC pads to the XIAO, with no other components](docs/images/direct-ec-pcb.png)
+
 # zmk-direct-ec
 
 A ZMK module for electrostatic-capacitive (EC) keyboards without an analog front end.
